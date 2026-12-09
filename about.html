@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Xavier Stroman, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About the NJIT Eats student food guide.">
+  <title>About Us | NJIT Eats</title>
+  <link rel="icon" href="images/favicon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles/main.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100 interior">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-maroon sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html"><img src="images/logo.png" alt="NJIT Eats logo, a fork and spoon in a red circle" width="40" height="40" class="me-2">NJIT Eats</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore by Area</a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item fw-bold" href="explore-by-area.html">All of Area</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item" href="near-campus.html">Near Campus (University Heights)</a></li><li><a class="dropdown-item" href="downtown-halsey.html">Downtown &amp; Halsey Street</a></li><li><a class="dropdown-item" href="ironbound.html">The Ironbound</a></li></ul>
+        </li><li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore by Category</a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item fw-bold" href="explore-by-category.html">All of Category</a></li><li><hr class="dropdown-divider"></li><li><a class="dropdown-item" href="cheap-eats.html">Cheap Eats (Under $10)</a></li><li><a class="dropdown-item" href="coffee-study.html">Coffee &amp; Study Spots</a></li><li><a class="dropdown-item" href="late-night.html">Late-Night Food</a></li></ul>
+        </li><li class="nav-item"><a class="nav-link" href="getting-there.html">Getting There</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About Us</a></li><li class="nav-item ms-lg-2"><a class="nav-link btn btn-warning text-dark fw-bold px-3" href="suggest-a-spot.html">Suggest a Spot</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="flex-shrink-0">
+    <div class="page-band text-white">
+      <div class="container py-4">
+        <nav aria-label="breadcrumb" class="small mb-2 crumbs"><a href="index.html">Home</a> <span class="mx-1">&rsaquo;</span> <span aria-current="page">About Us</span></nav>
+        <h1 class="display-6 fw-bold mb-1">About Us</h1>
+        <p class="lead mb-0">Why NJIT Eats exists and who it's for.</p>
+      </div>
+    </div>
+    <div class="container py-4">
+      <div class="row g-4">
+        <section class="col-12 col-lg-8">
+          <div class="clearfix">
+            <img src="images/about.jpg" alt="Illustration of pizza, coffee and a taco with the words By students, for students" class="img-fluid rounded shadow-sm float-md-start me-md-4 mb-3 float-img">
+            <p>NJIT Eats started as a class project in IS 117 at NJIT. The idea came from a simple problem: a lot of students, especially commuters and first-years, don't know where to eat in Newark and end up at the same one or two places every day.</p>
+            <p>This site puts the best nearby spots in one place, sorted by area and by what you're looking for. Every listing has an address, price range, hours and a directions link, so you can decide fast and get back to class.</p>
+          </div>
+          <h2 class="h4 fw-bold section-title mt-3">Our goals</h2>
+          <ul>
+            <li>Help NJIT and Rutgers-Newark students find good food without getting lost.</li>
+            <li>Point out cheap options for students on a budget.</li>
+            <li>Show more of Newark than just the blocks around campus.</li>
+          </ul>
+          <h2 class="h4 fw-bold section-title">How we pick spots</h2>
+          <p>We list places that are close to campus, well reviewed and good value for students. Hours were checked in December 2026. If something has changed, let us know.</p>
+        </section>
+        <aside class="col-12 col-lg-4">
+          <div class="card shadow-sm mb-4"><div class="card-body"><h2 class="h6 fw-bold">Made by</h2><p class="mb-0">Xavier Stroman, Business Information Systems, NJIT</p></div></div>
+          <div class="card shadow-sm text-center bg-cream"><div class="card-body"><h2 class="h6 fw-bold">Help us grow the list</h2><a href="suggest-a-spot.html" class="btn btn-maroon mt-2">Suggest a Spot</a></div></div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="footer mt-auto bg-dark text-light pt-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4"><h2 class="h5 fw-bold"><img src="images/logo.png" alt="NJIT Eats logo" width="28" height="28" class="me-2">NJIT Eats</h2><p class="small text-light-emphasis mb-0">A student-made guide to food around NJIT and Newark.</p></div>
+        <div class="col-6 col-md-2"><h3 class="h6 fw-bold">By Area</h3><ul class="list-unstyled small"><li><a href="near-campus.html">Near Campus</a></li><li><a href="downtown-halsey.html">Downtown &amp; Halsey St</a></li><li><a href="ironbound.html">The Ironbound</a></li></ul></div>
+        <div class="col-6 col-md-3"><h3 class="h6 fw-bold">By Category</h3><ul class="list-unstyled small"><li><a href="cheap-eats.html">Cheap Eats</a></li><li><a href="coffee-study.html">Coffee &amp; Study Spots</a></li><li><a href="late-night.html">Late-Night Food</a></li></ul></div>
+        <div class="col-12 col-md-3"><h3 class="h6 fw-bold">Site</h3><ul class="list-unstyled small"><li><a href="getting-there.html">Getting There</a></li><li><a href="about.html">About Us</a></li><li><a href="suggest-a-spot.html">Suggest a Spot</a></li></ul></div>
+      </div>
+      <div class="border-top border-secondary mt-3 py-3 small d-flex flex-wrap gap-2 justify-content-between">
+        <span>&copy; Copyright Xavier Stroman, December 1, 2026. All rights reserved.</span>
+        <span><a href="terms.html">Terms of Use</a> | <a href="privacy.html">Privacy Statement</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

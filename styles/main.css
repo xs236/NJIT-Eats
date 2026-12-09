@@ -1,0 +1,41 @@
+/* DEVELOPER: Xavier Stroman, IS117-001, Fall 2026 */
+:root { --maroon: #8b1a2b; --maroon-dark: #5e0f1c; --cream: #fbf3e8; }
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: 1.05rem; color: #2b2b2b; }
+.bg-maroon { background-color: var(--maroon) !important; }
+.text-maroon { color: var(--maroon) !important; }
+.bg-cream { background-color: var(--cream) !important; }
+a { color: var(--maroon); }
+footer a { color: #f1c8cf; }
+footer a:hover { color: #fff; }
+.btn-maroon { background: var(--maroon); color: #fff; border: none; }
+.btn-maroon:hover, .btn-maroon:focus { background: var(--maroon-dark); color: #fff; }
+.btn-outline-maroon { border: 2px solid var(--maroon); color: var(--maroon); font-weight: 600; }
+.btn-outline-maroon:hover { background: var(--maroon); color: #fff; }
+.navbar .nav-link { font-weight: 500; }
+.navbar .dropdown-item.active, .navbar .dropdown-item:active { background: var(--maroon); }
+
+/* Home page template */
+.hero { min-height: 70vh; background: linear-gradient(rgba(30, 8, 12, .45), rgba(30, 8, 12, .55)), url("../images/hero.jpg") center / cover no-repeat; }
+.hero-box { max-width: 760px; background: rgba(60, 10, 20, .72); backdrop-filter: blur(2px); }
+.home-card { transition: transform .15s ease; border: none; }
+.home-card:hover { transform: translateY(-4px); }
+.home-card .card-img-top { aspect-ratio: 8 / 5; object-fit: cover; }
+.cta-box { background: linear-gradient(120deg, var(--maroon), var(--maroon-dark)); color: #fff; }
+
+/* Interior page template */
+.page-band { background: linear-gradient(120deg, var(--maroon), var(--maroon-dark)); }
+.page-band .crumbs a { color: #f8d7dc; }
+.section-title { border-left: 5px solid var(--maroon); padding-left: .6rem; }
+.float-img { max-width: 360px; }
+.hub-row img { min-height: 180px; }
+.spot h3 { color: var(--maroon-dark); }
+
+/* Responsive: fonts and images scale on small screens */
+@media (max-width: 767.98px) {
+  body { font-size: 1rem; }
+  .float-img { max-width: 100%; width: 100%; }
+  .hero { min-height: 60vh; }
+  .display-4 { font-size: 2.2rem; }
+  .display-6 { font-size: 1.7rem; }
+  .navbar-nav .btn { margin-top: .5rem; }
+}
